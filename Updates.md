@@ -1,5 +1,6 @@
 # 2nd November 2019
 * Fixed bug where photos in the root folder weren't included
+* Added a label showing the last two parts of the file path to the bottom of the image
 
 # 27th July 2019
 * Added support for multiple image file formats,  .jpg/.jpeg, .gif, .bmp, .png, .tiff
