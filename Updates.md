@@ -1,3 +1,6 @@
+# 11th November 2019
+* Fix bug in label where not all components were shown
+
 # 2nd November 2019
 * Fixed bug where photos in the root folder weren't included
 * Added a label showing the last two parts of the file path to the bottom of the image
