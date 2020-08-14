@@ -1,3 +1,6 @@
+# 14th August 2020
+* Add new mode to show images from only one directory. This is chosen at random from all directories with more than 100 files. The mode is configurable in the settings window
+
 # 11th November 2019
 * Fix bug in label where not all components were shown
 
