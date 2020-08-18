@@ -14,4 +14,6 @@
 # 27th July 2019
 * Added support for multiple image file formats,  .jpg/.jpeg, .gif, .bmp, .png, .tiff
 * Reads EXIF metadata where it exists to determine the orientation of the image. Previously we were only looking at the height and width dimensions
-                        
+           
+# 11th June 2019
+* Initial commit to GitHub. I had been running this code previously since 2011 at home.             
