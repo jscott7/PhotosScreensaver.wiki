@@ -1,3 +1,6 @@
+# 8th June 2023
+* Add unit tests project
+
 # 18th August 2020 
 * Added option to randomly select the image discovery mode
 
