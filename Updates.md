@@ -1,3 +1,6 @@
+# 19th February 2024
+* Add "This week in history" option. Will display images +/- 7 days from the current day of the month
+
 # 8th June 2023
 * Add unit tests project
 
